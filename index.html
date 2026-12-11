@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Manual ilustrado de tarântulas com guia de manejo, terrários, ecdise e galeria de espécies.">
+<title>Toca da Tarântula · Guia de tarântulas</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#"><span aria-hidden="true">✳</span> Toca da Tarântula</a>
+    <nav aria-label="Navegação principal"><a href="#manejo">Manejo</a><a href="#terrarios">Terrários</a><a href="#especies">Espécies</a></nav>
+  </div>
+</header>
+<main id="conteudo">
+  <section class="hero" aria-labelledby="titulo">
+    <div class="hero-photo" role="img" aria-label="Tarântula Grammostola pulchripes com faixas douradas nas pernas"></div>
+    <div class="wrap hero-content">
+      <p class="eyebrow">Guia ilustrado de tarântulas</p>
+      <h1 id="titulo">Toca da<br><em>Tarântula</em></h1>
+      <p class="intro">Da preparação do terrário à primeira muda. Explore os cuidados essenciais e conheça oito espécies de tarântulas.</p>
+      <div class="actions"><a class="button primary" href="#manejo">Explorar o guia</a><a class="button secondary" href="#especies">Ver espécies</a></div>
+    </div>
+    <p class="photo-credit"><i>Grammostola pulchripes</i> · <a href="https://commons.wikimedia.org/wiki/File:Grammostola_pulchripes_sur_fond_noir.jpg">Gean cartier</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+  </section>
+  <section class="wrap section" id="manejo">
+    <div class="section-head"><div><p class="eyebrow">Guia de manejo</p><h2>Encontre sua resposta</h2></div><label class="search">Buscar no guia<input id="search" type="search" placeholder="Ex.: sling, ecdise, substrato"></label></div>
+    <div id="topics" class="chips" aria-label="Filtrar por assunto"></div>
+    <p id="guide-status" class="sr" aria-live="polite"></p>
+    <div id="chapters" class="chapters"></div>
+    <noscript><p>Ative o JavaScript para navegar pelo guia.</p></noscript>
+  </section>
+  <section class="terrain" id="terrarios">
+    <div class="wrap section">
+      <p class="eyebrow">Montagem do recinto</p><h2>O terrário acompanha o hábito</h2>
+      <p class="lede">Compare o espaço de piso, a profundidade do substrato e a altura que cada tipo de recinto prioriza.</p>
+      <div id="habits" class="chips" aria-label="Tipos de terrário"></div>
+      <div id="habitat" class="habitat" aria-live="polite"></div>
+    </div>
+  </section>
+  <section class="wrap section" id="especies">
+    <p class="eyebrow">Galeria de tarântulas</p><h2>Conheça as espécies</h2>
+    <p class="lede">Explore as fotos e compare hábitos e perfis de manejo. O comportamento varia entre indivíduos.</p>
+    <div id="profiles" class="chips" aria-label="Filtrar por perfil de manejo"></div>
+    <div id="species" class="species"></div>
+  </section>
+  <section class="wrap section sources" id="fontes">
+    <h2>Sobre esta edição</h2>
+    <p class="lede">Adaptação da edição ilustrada e comentada de dezembro de 2026. A galeria traz os créditos das fotografias em cada ficha.</p>
+    <p>Autores indicados no original, sob nomes fictícios: Henrique Rodrigues, Diogo Nogueira e Alexandre Pires.</p>
+    <details><summary>Referências da edição</summary><ol id="refs"></ol></details>
+  </section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#"><span aria-hidden="true">✳</span> Toca da Tarântula</a><a href="#conteudo">Voltar ao início</a></footer>
+<dialog id="species-dialog" aria-labelledby="species-title">
+  <button class="close" aria-label="Fechar ficha">×</button>
+  <div id="species-info"></div>
+</dialog>
+</body>
+</html>
